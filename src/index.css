@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@layer base {
+  input[type="number"],
+  input[type="text"],
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+  
+  body {
+    -webkit-tap-highlight-color: transparent;
+    @apply antialiased;
+  }
+}
+
+/* Fix scrolling on mobile */
+html, body {
+  height: 100%;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Prevent text selection on buttons and nav */
+button, nav {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Custom scrollbar for table */
+.overflow-x-auto::-webkit-scrollbar {
+  height: 4px;
+}
+.overflow-x-auto::-webkit-scrollbar-track {
+  background: transparent;
+}
+.overflow-x-auto::-webkit-scrollbar-thumb {
+  background: #e2e8f0;
+  border-radius: 10px;
+}
